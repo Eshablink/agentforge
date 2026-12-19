@@ -7,7 +7,11 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-API-009688.svg)](https://fastapi.tiangolo.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%2B%20pgvector-4169E1.svg)](https://www.postgresql.org/)
 
-> **A production-oriented full-stack agentic AI workspace for grounded answers, validated tools, durable memory, and live streaming.**
+**Ask questions about a document and inspect the evidence behind the answer.**
+
+[Review five example cases without signing in](evaluation/datasets/rag_cases.json) · [Inspect API tests](backend/tests/test_api_rag.py)
+
+To try it in the hosted workspace, sign in and upload a small sample document containing “The capital of France is Paris.” Ask which city it names and check the citation. Then ask for a detail absent from the document. The evaluation cases show the expected behavior when retrieval returns no evidence. They are test inputs, not a measured accuracy score.
 
 > **Live application:** https://agentforge-web-3rn1.onrender.com — the hosted frontend is deployed from `main`.
 
