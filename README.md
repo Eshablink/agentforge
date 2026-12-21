@@ -13,7 +13,18 @@
 
 To try it in the hosted workspace, sign in and upload a small sample document containing “The capital of France is Paris.” Ask which city it names and check the citation. Then ask for a detail absent from the document. The evaluation cases show the expected behavior when retrieval returns no evidence. They are test inputs, not a measured accuracy score.
 
-> **Live application:** https://agentforge-web-3rn1.onrender.com — the hosted frontend is deployed from `main`.
+## Public evidence workspace
+
+**[Open the browser-only demo](https://eshablink.github.io/agentforge/)** (requires GitHub Pages publishing to be enabled). No account, database, backend, model download, or API key. Use fictional sample policies, paste text, or choose local TXT/Markdown documents. Ask about refunds, support hours, or an unsupported fact; inspect original passages and export the evidence report. Documents and query history stay in memory and are cleared on reload. The service worker caches only the static app shell, so it can reload offline after its first successful load.
+
+The demo is an **extractive lexical retrieval baseline**, not a generative LLM, vector search, or verified fact checker. It returns matching source excerpts and abstains below the match threshold. File types are limited to TXT/Markdown (1 MB per file, 20 documents); PDF remains a capability of the hosted full-stack app. The sample policies are fictional. No model accuracy or production uptime is claimed.
+
+- [Workspace source](docs/index.html) · [Retrieval engine](docs/engine.mjs) · [Unit tests](tests/demo.test.mjs) · [Browser checks](tests/browser.cjs)
+- Browser QA generates desktop and mobile screenshots as Actions artifacts; successful Pages deployments include [desktop screenshot](https://eshablink.github.io/agentforge/screenshots/workspace.jpg) and [mobile screenshot](https://eshablink.github.io/agentforge/screenshots/mobile.jpg).
+- Run locally: `python -m http.server 8000 --directory docs`, then open http://localhost:8000. Unit checks: `node --test tests/demo.test.mjs`. Browser checks: `npm install --no-save --no-package-lock playwright@1.51.1 && npx playwright install chromium && node tests/browser.cjs`.
+- First-time publishing: repository **Settings → Pages → Build and deployment → Source → GitHub Actions**, then run **AgentForge public demo** in Actions. Subsequent changes to the demo trigger its QA & deploy workflow independently of Render.
+
+> **Full-stack application (optional):** https://agentforge-web-3rn1.onrender.com — hosted separately and may be unavailable due to free-tier cold starts, quotas, database connectivity or provider configuration. Its authenticated RAG, pgvector, SSE and agent API remain intact. If it is unavailable, use the public browser-only demo rather than retrying login indefinitely.
 
 AgentForge is an end-to-end AI engineering project built around a simple idea: **agentic behavior should be useful, inspectable, constrained, and deployable**.
 

@@ -18,7 +18,13 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   const headers = new Headers(init.headers);
   if (accessToken) headers.set("Authorization", `Bearer ${accessToken}`);
   if (init.body && !(init.body instanceof FormData) && !headers.has("Content-Type")) headers.set("Content-Type", "application/json");
-  const response = await fetch(`${baseUrl}${path}`, { ...init, headers });
+  let response: Response;
+  try {
+    response = await fetch(`${baseUrl}${path}`, { ...init, headers, signal: init.signal ?? AbortSignal.timeout(25000) });
+  } catch (error) {
+    if (init.signal?.aborted) throw error;
+    throw new Error("The hosted service is not responding. Try again later, or open the browser-only demo (no login required).");
+  }
   if (!response.ok) {
     const payload = await response.json().catch(() => null) as { detail?: string } | null;
     if (response.status === 401 && path !== "/auth/login" && path !== "/auth/register") setAccessToken(null);

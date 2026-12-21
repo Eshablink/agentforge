@@ -589,6 +589,7 @@ export function HomePage({ apiUrl, appInfo }: Props) {
               </button>
             </div>
             <p className="auth-footnote">Your session uses an opaque bearer token and is scoped to your account.</p>
+            <p className="auth-footnote"><a href="https://eshablink.github.io/agentforge/" style={{ color: "var(--accent)", textDecoration: "underline" }}>Try the browser-only demo without signing in</a>. Local lexical retrieval only; no documents are sent to the backend.</p>
           </div>
         </section>
       </main>

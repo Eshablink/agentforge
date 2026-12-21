@@ -1,0 +1,54 @@
+name: AgentForge public demo
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'tests/demo.test.mjs'
+      - 'tests/browser.cjs'
+      - '.github/workflows/public-demo.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: agentforge-pages
+  cancel-in-progress: true
+jobs:
+  test-and-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - run: node --test tests/demo.test.mjs
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: mkdir -p docs/screenshots && node tests/browser.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agentforge-browser-screenshots
+          path: docs/screenshots/
+      - name: Package public demo
+        run: |
+          mkdir -p public-demo/screenshots
+          cp docs/index.html docs/demo.css docs/demo.js docs/engine.mjs docs/sw.js docs/.nojekyll public-demo/
+          cp docs/screenshots/*.jpg public-demo/screenshots/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public-demo
+  deploy:
+    needs: test-and-package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy verified public demo
+        id: deployment
+        uses: actions/deploy-pages@v4

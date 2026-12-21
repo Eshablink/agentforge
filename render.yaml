@@ -10,7 +10,8 @@ services:
     dockerfilePath: ./backend/Dockerfile
     dockerContext: .
     autoDeployTrigger: checksPass
-    preDeployCommand: alembic -c alembic.ini upgrade head
+    # The free service does not support a separate pre-deploy command. Migrate before serving.
+    dockerCommand: "sh -c 'alembic -c alembic.ini upgrade head && exec python serve.py'"
     healthCheckPath: /ready
     maxShutdownDelaySeconds: 120
     envVars:
@@ -52,7 +53,7 @@ services:
   - type: web
     name: agentforge-web
     runtime: static
-    buildCommand: npm ci && npm run build
+    buildCommand: npm --prefix frontend ci && npm --prefix frontend run build
     staticPublishPath: ./frontend/dist
     autoDeployTrigger: checksPass
     envVars:

@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {retrieve,samples,passages} from '../docs/engine.mjs';
+const docs=samples.map((d,i)=>({...d,id:i}));
+test('finds exact refund evidence',()=>{const r=retrieve('What is the refund window?',docs);assert.ok(r.hits[0].text.includes('14 calendar days'));assert.equal(r.hits[0].name,'Support policy.md');});
+test('abstains on absent CEO',()=>assert.equal(retrieve('Who is the CEO?',docs).hits.length,0));
+test('handles empty corpus and stop words',()=>{assert.equal(retrieve('refund',[]).hits.length,0);assert.equal(retrieve('what is it',docs).hits.length,0);});
+test('retrieves user documents not canned answers',()=>{const r=retrieve('When is enrollment deadline?',[{id:4,name:'custom',text:'Enrollment deadline is 12 May.'}]);assert.equal(r.hits[0].text,'Enrollment deadline is 12 May.');});
+test('chunks on sentences and line breaks',()=>assert.equal(passages({id:1,name:'a',text:'First sentence. Second sentence.\nThird line'}).length,3));
+test('unrelated single term cannot ground multiword query',()=>assert.equal(retrieve('What is the enrollment deadline?',docs).hits.length,0));
