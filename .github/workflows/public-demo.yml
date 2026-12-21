@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   test-and-package:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
@@ -40,7 +40,7 @@ jobs:
           path: public-demo
   deploy:
     needs: test-and-package
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       pages: write
       id-token: write
