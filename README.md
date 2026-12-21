@@ -20,7 +20,11 @@ To try it in the hosted workspace, sign in and upload a small sample document co
 The demo is an **extractive lexical retrieval baseline**, not a generative LLM, vector search, or verified fact checker. It returns matching source excerpts and abstains below the match threshold. File types are limited to TXT/Markdown (1 MB per file, 20 documents); PDF remains a capability of the hosted full-stack app. The sample policies are fictional. No model accuracy or production uptime is claimed.
 
 - [Workspace source](docs/index.html) · [Retrieval engine](docs/engine.mjs) · [Unit tests](tests/demo.test.mjs) · [Browser checks](tests/browser.cjs)
-- Browser QA generates desktop and mobile screenshots as Actions artifacts; successful Pages deployments include [desktop screenshot](https://eshablink.github.io/agentforge/screenshots/workspace.jpg) and [mobile screenshot](https://eshablink.github.io/agentforge/screenshots/mobile.jpg).
+- [Desktop screenshot](assets/demo/workspace.jpg) · [Mobile screenshot](assets/demo/mobile.jpg) — captured by automated Chromium browser QA on the tested version, not an illustration.
+
+![AgentForge browser evidence workspace](assets/demo/workspace.jpg)
+
+Browser QA covers sample queries, insufficient evidence, adding pasted/uploaded documents, removal, history, JSON export, theme, offline reload and mobile layout. The screenshots are also included in successful Pages builds.
 - Run locally: `python -m http.server 8000 --directory docs`, then open http://localhost:8000. Unit checks: `node --test tests/demo.test.mjs`. Browser checks: `npm install --no-save --no-package-lock playwright@1.51.1 && npx playwright install chromium && node tests/browser.cjs`.
 - First-time publishing: repository **Settings → Pages → Build and deployment → Source → GitHub Actions**, then run **AgentForge public demo** in Actions. Subsequent changes to the demo trigger its QA & deploy workflow independently of Render.
 
