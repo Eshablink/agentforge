@@ -26,7 +26,7 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright@1.51.1
       - run: npx playwright install --with-deps chromium
       - run: mkdir -p docs/screenshots && node tests/browser.cjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: agentforge-browser-screenshots
           path: docs/screenshots/
