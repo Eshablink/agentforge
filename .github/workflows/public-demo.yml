@@ -35,7 +35,7 @@ jobs:
           mkdir -p public-demo/screenshots
           cp docs/index.html docs/demo.css docs/demo.js docs/engine.mjs docs/sw.js docs/.nojekyll public-demo/
           cp docs/screenshots/*.jpg public-demo/screenshots/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: public-demo
   deploy:
