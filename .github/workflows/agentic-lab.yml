@@ -9,6 +9,7 @@ on:
       - 'backend/agentic_lab_tests/**'
       - 'docs/agentic-*'
       - '.github/workflows/agentic-lab.yml'
+      - 'tests/browser.cjs'
   workflow_dispatch:
 permissions:
   contents: read
@@ -44,3 +45,8 @@ jobs:
         with:
           node-version: '22'
       - run: node --test tests/demo.test.mjs
+      - name: Install browser test dependencies
+        run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - name: Verify existing workspace and agentic replay in Chromium
+        run: mkdir -p docs/screenshots && node tests/browser.cjs
