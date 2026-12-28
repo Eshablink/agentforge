@@ -1,0 +1,52 @@
+name: AgentForge agentic lab
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, feat/agentic-workflow-lab]
+    paths:
+      - 'backend/agentic_lab/**'
+      - 'backend/agentic_lab_tests/**'
+      - 'docs/agentic-*'
+      - '.github/workflows/agentic-lab.yml'
+      - 'tests/browser.cjs'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-evaluation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      LANGSMITH_TRACING: 'false'
+      LANGCHAIN_TRACING_V2: 'false'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: backend/agentic_lab/requirements.txt
+      - run: python -m pip install -r backend/agentic_lab/requirements.txt
+      - name: Test actual graph, MCP and retry behavior
+        working-directory: backend
+        run: python -m pytest -q agentic_lab_tests
+      - name: Regenerate golden report and detect regression
+        working-directory: backend
+        run: |
+          python -m agentic_lab.evaluate --output /tmp/agentic-results.json
+          diff -u ../docs/agentic-results.json /tmp/agentic-results.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agentic-golden-report
+          path: /tmp/agentic-results.json
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - run: node --test tests/demo.test.mjs
+      - name: Install browser test dependencies
+        run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - name: Verify existing workspace and agentic replay in Chromium
+        run: mkdir -p docs/screenshots && node tests/browser.cjs

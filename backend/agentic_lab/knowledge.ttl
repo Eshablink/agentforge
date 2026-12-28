@@ -1,0 +1,10 @@
+@prefix af: <https://example.invalid/agentforge/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+af:Service a owl:Class .
+af:owner a owl:DatatypeProperty ; rdfs:domain af:Service .
+af:approval a owl:DatatypeProperty ; rdfs:domain af:Service .
+af:access a af:Service ; af:owner "Identity Operations" ; af:approval "Line manager" .
+af:travel a af:Service ; af:owner "Finance Operations" ; af:approval "Budget owner" .
+af:equipment a af:Service ; af:owner "IT Support" ; af:approval "Department manager" .
+af:incident a af:Service ; af:owner "Security Operations" ; af:approval "Incident commander" .

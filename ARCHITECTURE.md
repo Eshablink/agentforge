@@ -80,3 +80,9 @@ Request IDs correlate safe lifecycle telemetry. Telemetry does not contain answe
 ## Remaining limits
 
 The Render Blueprint is a deployment definition, not proof of a completed cloud rollout. Real credentials, DNS/custom domains, TLS Redis and operator verification are required. Enterprise SSO/MFA, broad live quality benchmarking and automatic rollback orchestration remain deferred.
+
+## Agentic workflow lab
+
+Optional lab: a typed LangGraph state routes questions to an official MCP stdio client/server. The server exposes read-only lexical policy search and fixed-query RDF lookup. The browser replay displays recorded golden outputs; it does not execute Python.
+
+See [the lab documentation](docs/AGENTIC_LAB.md).

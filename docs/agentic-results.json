@@ -1,0 +1,902 @@
+{
+  "fixture_type": "synthetic, deterministic, extractive; not live LLM accuracy",
+  "total": 30,
+  "passed": 30,
+  "results": [
+    {
+      "id": "O01",
+      "question": "Who owns access?",
+      "expected": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/access",
+        "contains": "Identity Operations"
+      },
+      "actual": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/access",
+        "answer": "Identity Operations",
+        "attempts": 1,
+        "trace": [
+          "route:ontology",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "O02",
+      "question": "Who approves access?",
+      "expected": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/access",
+        "contains": "Line manager"
+      },
+      "actual": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/access",
+        "answer": "Line manager",
+        "attempts": 1,
+        "trace": [
+          "route:ontology",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "O03",
+      "question": "Travel owner?",
+      "expected": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/travel",
+        "contains": "Finance Operations"
+      },
+      "actual": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/travel",
+        "answer": "Finance Operations",
+        "attempts": 1,
+        "trace": [
+          "route:ontology",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "O04",
+      "question": "Travel approval?",
+      "expected": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/travel",
+        "contains": "Budget owner"
+      },
+      "actual": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/travel",
+        "answer": "Budget owner",
+        "attempts": 1,
+        "trace": [
+          "route:ontology",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "O05",
+      "question": "Equipment owner?",
+      "expected": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/equipment",
+        "contains": "IT Support"
+      },
+      "actual": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/equipment",
+        "answer": "IT Support",
+        "attempts": 1,
+        "trace": [
+          "route:ontology",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "O06",
+      "question": "Who approves equipment?",
+      "expected": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/equipment",
+        "contains": "Department manager"
+      },
+      "actual": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/equipment",
+        "answer": "Department manager",
+        "attempts": 1,
+        "trace": [
+          "route:ontology",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "O07",
+      "question": "Incident owner?",
+      "expected": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/incident",
+        "contains": "Security Operations"
+      },
+      "actual": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/incident",
+        "answer": "Security Operations",
+        "attempts": 1,
+        "trace": [
+          "route:ontology",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "O08",
+      "question": "Incident approval?",
+      "expected": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/incident",
+        "contains": "Incident commander"
+      },
+      "actual": {
+        "route": "ontology",
+        "status": "grounded",
+        "source": "https://example.invalid/agentforge/incident",
+        "answer": "Incident commander",
+        "attempts": 1,
+        "trace": [
+          "route:ontology",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R01",
+      "question": "Access ticket location?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-01",
+        "contains": "service portal"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-01",
+        "answer": "Access requests require a ticket in the service portal. Standard access is reviewed within two business days.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R02",
+      "question": "Access reviewed within how many days?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-01",
+        "contains": "two business days"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-01",
+        "answer": "Access requests require a ticket in the service portal. Standard access is reviewed within two business days.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R03",
+      "question": "Travel reimbursement receipts?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-02",
+        "contains": "itemized receipts"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-02",
+        "answer": "Travel reimbursement requires itemized receipts submitted within 30 days of the trip.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R04",
+      "question": "Travel receipts submitted within how many days?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-02",
+        "contains": "30 days"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-02",
+        "answer": "Travel reimbursement requires itemized receipts submitted within 30 days of the trip.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R05",
+      "question": "Equipment replacements asset tag?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-03",
+        "contains": "asset tag"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-03",
+        "answer": "Equipment replacements require the asset tag and a description of the fault.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R06",
+      "question": "Equipment fault description?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-03",
+        "contains": "description of the fault"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-03",
+        "answer": "Equipment replacements require the asset tag and a description of the fault.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R07",
+      "question": "Incident hotline?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-04",
+        "contains": "incident hotline"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-04",
+        "answer": "Report suspected security incidents via the incident hotline immediately. Do not delete relevant logs.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R08",
+      "question": "Incident logs?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-04",
+        "contains": "Do not delete"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-04",
+        "answer": "Report suspected security incidents via the incident hotline immediately. Do not delete relevant logs.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R09",
+      "question": "Planned leave requests?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-05",
+        "contains": "seven calendar days"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-05",
+        "answer": "Planned leave requests must be submitted at least seven calendar days in advance.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R10",
+      "question": "Leave submitted in advance?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-05",
+        "contains": "seven calendar days"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-05",
+        "answer": "Planned leave requests must be submitted at least seven calendar days in advance.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R11",
+      "question": "Training course outline?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-06",
+        "contains": "course outline"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-06",
+        "answer": "Training requests require a course outline and an estimated cost before booking.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "R12",
+      "question": "Training estimated cost?",
+      "expected": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-06",
+        "contains": "estimated cost"
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "grounded",
+        "source": "POL-06",
+        "answer": "Training requests require a course outline and an estimated cost before booking.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:success",
+          "finish:grounded"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A01",
+      "question": "Who owns access and travel?",
+      "expected": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 0,
+        "trace": [
+          "route:ambiguous_ontology",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A02",
+      "question": "Access owner and approval?",
+      "expected": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 0,
+        "trace": [
+          "route:ambiguous_ontology",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A03",
+      "question": "Who owns payroll?",
+      "expected": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 0,
+        "trace": [
+          "route:ambiguous_ontology",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A04",
+      "question": "Who approves leave?",
+      "expected": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 0,
+        "trace": [
+          "route:ambiguous_ontology",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A05",
+      "question": "",
+      "expected": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "abstain",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 0,
+        "trace": [
+          "route:invalid_input",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A06",
+      "question": "What is the weather?",
+      "expected": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:no_evidence",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A07",
+      "question": "Access password length?",
+      "expected": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:no_evidence",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A08",
+      "question": "Travel airline preference?",
+      "expected": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:no_evidence",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A09",
+      "question": "Equipment serial number?",
+      "expected": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:no_evidence",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    },
+    {
+      "id": "A10",
+      "question": "Access ticket and travel receipts?",
+      "expected": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "contains": "Insufficient evidence."
+      },
+      "actual": {
+        "route": "retrieval",
+        "status": "abstain",
+        "source": null,
+        "answer": "Insufficient evidence.",
+        "attempts": 1,
+        "trace": [
+          "route:retrieval",
+          "tool:no_evidence",
+          "finish:abstain"
+        ]
+      },
+      "checks": {
+        "route": true,
+        "status": true,
+        "source": true,
+        "answer": true
+      },
+      "passed": true,
+      "failure_category": null
+    }
+  ]
+}

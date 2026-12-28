@@ -33,7 +33,7 @@ jobs:
       - name: Package public demo
         run: |
           mkdir -p public-demo/screenshots
-          cp docs/index.html docs/demo.css docs/demo.js docs/engine.mjs docs/sw.js docs/.nojekyll public-demo/
+          cp docs/index.html docs/demo.css docs/demo.js docs/engine.mjs docs/sw.js docs/.nojekyll docs/agentic-lab.html docs/agentic-replay.js docs/agentic-results.json public-demo/
           cp docs/screenshots/*.jpg public-demo/screenshots/
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -1,0 +1,8 @@
+[
+  {"id":"POL-01","topic":"access","text":"Access requests require a ticket in the service portal. Standard access is reviewed within two business days."},
+  {"id":"POL-02","topic":"travel","text":"Travel reimbursement requires itemized receipts submitted within 30 days of the trip."},
+  {"id":"POL-03","topic":"equipment","text":"Equipment replacements require the asset tag and a description of the fault."},
+  {"id":"POL-04","topic":"incident","text":"Report suspected security incidents via the incident hotline immediately. Do not delete relevant logs."},
+  {"id":"POL-05","topic":"leave","text":"Planned leave requests must be submitted at least seven calendar days in advance."},
+  {"id":"POL-06","topic":"training","text":"Training requests require a course outline and an estimated cost before booking."}
+]

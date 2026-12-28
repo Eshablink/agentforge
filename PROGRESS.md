@@ -68,3 +68,9 @@ The latest product milestone is now merged to main and deployed:
 ### Repository hygiene
 
 Merged/obsolete UI pull requests have been consolidated or closed. Future feature work should use short-lived branches and merge back to main; GitHub's automatic head-branch deletion should be enabled so merged feature branches do not accumulate.
+
+## Agentic workflow lab
+
+Agentic workflow lab: implemented separately from the production API. Local Python 3.12 verification: 9 pytest tests and 30/30 synthetic golden cases passed. CI and deployment remain pending until the PR is verified.
+
+See [the lab documentation](docs/AGENTIC_LAB.md).

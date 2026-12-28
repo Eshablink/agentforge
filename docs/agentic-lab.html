@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentForge | Agentic workflow lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111319;color:#f1f2f6;font:16px/1.55 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:30px 20px 60px}a{color:#adbcff}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.12;margin:24px 0 8px}h2{font-size:1.25rem}.muted{color:#b5bdcc}.panel{background:#1a1e28;border:1px solid #303747;border-radius:16px;padding:20px;margin:20px 0}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.metric{padding:16px;background:#151821;border-radius:10px}.metric strong{display:block;font-size:1.6rem;color:#9de2bc}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}select{width:100%;padding:12px;border:1px solid #56617a;border-radius:8px;background:#111319;color:white;font:inherit}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#111319;padding:12px;border-radius:8px}p{overflow-wrap:anywhere}li{padding:3px}label{display:block;margin-bottom:8px}code{overflow-wrap:anywhere}@media(max-width:650px){.layout{grid-template-columns:1fr}}
+</style></head><body><main>
+<a href="./">← Evidence workspace</a>
+<h1>Agentic workflow lab</h1>
+<p class="muted">Explore recorded outputs from a real LangGraph workflow, local MCP tools, and RDF knowledge lookup. This is a static replay of synthetic regression cases, not a live Python server or LLM.</p>
+<div class="panel"><div class="metrics"><div class="metric"><strong id="passed">—</strong>Golden cases passed</div><div class="metric"><strong>2</strong>Read-only MCP tools</div><div class="metric"><strong>3</strong>Maximum attempts</div></div></div>
+<div class="panel"><label for="cases">Select a recorded regression case</label><select id="cases" disabled></select><p id="loading" role="status">Loading recorded evaluation…</p>
+<div class="layout"><section><h2>Expected behavior</h2><pre id="expected"></pre><h2>Recorded response</h2><p id="answer"></p><p class="muted" id="source"></p></section><section><h2>Workflow trace</h2><ol id="trace"></ol><h2>Regression checks</h2><ul id="checks"></ul></section></div></div>
+<p><a href="https://github.com/Eshablink/agentforge/tree/main/backend/agentic_lab">Inspect source</a> · <a href="./agentic-results.json">Download evaluation JSON</a></p>
+<p class="muted">Run locally with Python 3.12: install the lab requirements, then run <code>python -m agentic_lab.evaluate</code> from the backend directory. Existing authenticated RAG and browser-only document search are separate capabilities.</p>
+</main><script type="module" src="./agentic-replay.js"></script></body></html>

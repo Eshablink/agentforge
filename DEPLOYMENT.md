@@ -91,3 +91,9 @@ Application rollback should use the hosting platform's previous successful relea
 - Bearer credentials are not written to logs.
 - Health and readiness probes remain outside AI throttling.
 - Demo data contains no personal or secret information.
+
+## Agentic workflow lab
+
+The optional lab has independent Python 3.12 requirements and a GitHub Actions regression gate. The Pages workflow packages the static replay and recorded JSON; no new cloud resource or paid service is needed.
+
+See [the lab documentation](docs/AGENTIC_LAB.md).

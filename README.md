@@ -13,6 +13,12 @@
 
 To try it in the hosted workspace, sign in and upload a small sample document containing “The capital of France is Paris.” Ask which city it names and check the citation. Then ask for a detail absent from the document. The evaluation cases show the expected behavior when retrieval returns no evidence. They are test inputs, not a measured accuracy score.
 
+## Agentic workflow lab
+
+An optional, credential-free companion demonstrates **LangGraph, official MCP stdio tools, RDF/OWL and SPARQL, bounded retries, pytest and CI regression testing**. The lab is isolated from production RAG and uses fictional policies, deterministic routing and extractive evidence. Local results: **9 pytest tests passed; 30/30 synthetic golden cases passed**. These are fixture results, not live LLM accuracy.
+
+[Implementation and run instructions](docs/AGENTIC_LAB.md) · [Recorded evaluation](docs/agentic-results.json) · [Golden fixtures](backend/agentic_lab/golden.json) · [Static replay source](docs/agentic-lab.html). The replay is published by the existing Pages workflow after merge and successful deployment.
+
 ## Public evidence workspace
 
 **[Open the browser-only demo](https://eshablink.github.io/agentforge/)** (requires GitHub Pages publishing to be enabled). No account, database, backend, model download, or API key. Use fictional sample policies, paste text, or choose local TXT/Markdown documents. Ask about refunds, support hours, or an unsupported fact; inspect original passages and export the evidence report. Documents and query history stay in memory and are cleared on reload. The service worker caches only the static app shell, so it can reload offline after its first successful load.
