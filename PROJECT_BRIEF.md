@@ -42,3 +42,9 @@ The repository defines a repeatable first cloud target. Actual provisioning requ
 ## Deliberately deferred
 
 SSO/MFA, enterprise identity, broad multilingual retrieval tuning, live LLM-as-judge benchmarking, arbitrary coding agents and automatic database rollback orchestration remain outside the current scope.
+
+## Agentic workflow lab
+
+An optional credential-free agentic workflow lab demonstrates LangGraph routing, MCP tool calls, RDF/SPARQL and deterministic golden-case evaluation without altering the authenticated application.
+
+See [the lab documentation](docs/AGENTIC_LAB.md).

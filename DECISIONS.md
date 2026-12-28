@@ -39,3 +39,9 @@ The deployment runbook recommends a managed provider's TLS connection settings a
 ## ADR-030 — Repository-level supply-chain controls
 
 Keep application security and delivery security as separate layers. Phase 14 adds CodeQL for Python and TypeScript/JavaScript and Dependabot for Python, npm and GitHub Actions updates. Dependency review is documented for enablement after the repository dependency graph is available. The controls use GitHub-native tooling and do not require application code changes or production credentials.
+
+## Agentic workflow lab
+
+ADR — Keep the agentic workflow lab isolated from the production backend: avoid dependency conflicts and preserve owner-scoped retrieval. Put stable service relationships in RDF, policy prose in retrieval, and routing rules in code. No paid APIs or external authentication for fictional local fixtures.
+
+See [the lab documentation](docs/AGENTIC_LAB.md).
